@@ -17,6 +17,8 @@ const BODY_FONTS = {
   'Iowan Old Style': '"Iowan Old Style", Georgia, serif',
   'Cambria': 'Cambria, Georgia, serif',
   'Constantia': 'Constantia, Georgia, serif',
+  // Libron, a bundled reading serif (SIL Open Font License)
+  'Libron': '"Libron", Georgia, serif',
   // a sans-serif for those who write in one (bundled, so it's the same everywhere)
   'Jost': '"Jost", "Avenir Next", "Helvetica Neue", Arial, sans-serif',
   // iA Writer's own face, bundled too (SIL Open Font License)
@@ -27,8 +29,8 @@ const BODY_FONTS = {
 // would fall back to Georgia, so offer the fonts Windows actually has.
 // Keep in step with bodyFonts in main.js.
 const BODY_FONT_CHOICES = IS_MAC
-  ? ['Georgia', 'Palatino', 'Baskerville', 'Hoefler Text', 'Iowan Old Style', 'Jost', 'iA Writer Quattro']
-  : ['Georgia', 'Palatino', 'Baskerville', 'Cambria', 'Constantia', 'Jost', 'iA Writer Quattro'];
+  ? ['Georgia', 'Palatino', 'Baskerville', 'Hoefler Text', 'Iowan Old Style', 'Libron', 'Jost', 'iA Writer Quattro']
+  : ['Georgia', 'Palatino', 'Baskerville', 'Cambria', 'Constantia', 'Libron', 'Jost', 'iA Writer Quattro'];
 
 function applyFonts() {
   const f = library.fonts || {};
